@@ -1,13 +1,13 @@
 {
-  "day": "2026-12-02",
+  "day": "2026-12-04",
   "risk": {
-    "BTC-USD": "normal",
+    "BTC-USD": "elevated",
     "DIA": "extreme",
     "EEM": "extreme",
     "EFA": "extreme",
     "ETH-USD": "normal",
     "EWJ": "extreme",
-    "FXI": "elevated",
+    "FXI": "normal",
     "GLD": "elevated",
     "HYG": "elevated",
     "IWM": "extreme",
@@ -19,7 +19,7 @@
     "USO": "normal",
     "UUP": "normal",
     "VNQ": "elevated",
-    "XLE": "extreme",
+    "XLE": "elevated",
     "XLF": "extreme",
     "XLK": "extreme",
     "XLP": "extreme",
@@ -30,10 +30,10 @@
     "2026-12-04",
     "2026-12-09"
   ],
-  "carry_net": 0.00369,
+  "carry_net": -0.00066,
   "quiet": false,
   "previous": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "risk": {
       "BTC-USD": "normal",
       "DIA": "extreme",
@@ -41,7 +41,7 @@
       "EFA": "extreme",
       "ETH-USD": "normal",
       "EWJ": "extreme",
-      "FXI": "normal",
+      "FXI": "elevated",
       "GLD": "elevated",
       "HYG": "elevated",
       "IWM": "extreme",
@@ -50,20 +50,21 @@
       "SPY": "extreme",
       "THD": "normal",
       "TLT": "elevated",
-      "USO": "elevated",
+      "USO": "normal",
       "UUP": "normal",
       "VNQ": "elevated",
       "XLE": "extreme",
       "XLF": "extreme",
       "XLK": "extreme",
       "XLP": "extreme",
-      "XLU": "calm",
+      "XLU": "normal",
       "XLV": "extreme"
     },
     "event_days": [
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-09"
     ],
-    "carry_net": -0.01936,
+    "carry_net": 0.00369,
     "quiet": false
   }
 }
