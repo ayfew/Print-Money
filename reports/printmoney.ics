@@ -10017,4 +10017,98 @@ DESCRIPTION:อ่านประมาณ 111 วินาที\n\nค
 URL:https://ayfew.github.io/Print-Money/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:1f4deb757d2168d3229f@printmoney
+DTSTAMP:20261207T081419Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:ช้างขาว: 8 ตลาดกำลังร้อน
+DESCRIPTION:อ่านประมาณ 101 วินาที\n\nค
+ วามเสี่ยงวันนี้กระจุกอยู
+ ่ที่ ตลาดเกิดใหม่ · บิตคอย
+ น์ · หุ้นญี่ปุ่น — 8 ตลาดผัน
+ ผวนสูงสุด ของตัวเอง ตัวแร
+ งสุดอยู่ที่ 29% (100% ของประวัต
+ ิตัวเอง)\n\nเปลี่ยนจากเมื่อ
+ วาน:\n  - 1 ตลาดความเสี่ยงขยับ
+ ขึ้น (normal → elevated): อีเธอเรียม\n\n
+ บริบทมหภาค:\n  - ดอกเบี้ยนโย
+ บายสหรัฐ (EFFR): 3.89% (+0bp จากเมื่อว
+ าน\, สูงกว่า 100% ของ 2 ปีที่ผ่า
+ นมา)\n  - พันธบัตร 2 ปี: 4.86% (+0bp จาก
+ เมื่อวาน\, สูงกว่า 99% ของ 2 ปี
+ ที่ผ่านมา)\n  - พันธบัตร 10 ปี: 5.
+ 08% (+1bp จากเมื่อวาน\, สูงกว่า 95% 
+ ของ 2 ปีที่ผ่านมา)\n  - ส่วนต่
+ าง 2 ปี–10 ปี: 0.22% — ปกติ (+1bp จากเ
+ มื่อวาน)\n  - ผลตอบแทนแท้จริ
+ ง 10 ปี (TIPS): 2.95% (+4bp จากเมื่อวาน\, 
+ สูงกว่า 100% ของ 2 ปีที่ผ่านมา
+ )\n  - VIX (ดัชนีความกลัว): 21.67 (+3.21 จ
+ ากเมื่อวาน\, สูงกว่า 83% ของ 2 
+ ปีที่ผ่านมา)\n\nจับตา:\n  - เฟดป
+ ระกาศดอกเบี้ย อีก 2 วัน (14:00 New
+  York\, with projections) — จากสถิติ 46 ครั้
+ ง วันแบบนี้ขยับ 1.14x ของวันป
+ กติ แรงสุดถึง 1.62x ที่ควรดูค
+ ือ ดอลลาร์สหรัฐ · หุ้นจีน · 
+ หุ้นกู้ผลตอบแทนสูง · ทองค
+ ำ · หุ้นเทค Nasdaq 100\n\nระวัง:\n  - 15 จ
+ าก 24 ตลาดผันผวนเกินปกติขอ
+ งตัวเอง เช่น ตลาดเกิดใหม่ 
+ · บิตคอยน์ · หุ้นญี่ปุ่น · ห
+ ุ้นเทค Nasdaq 100 · กลุ่มเทคโนโลย
+ ี · ดาวโจนส์ — สุดโต่งสุดคื
+ อ ตลาดเกิดใหม่ ที่ผันผวน 29%
+  ต่อปี สูงกว่า 100% ของประวัต
+ ิตัวเอง\n\nไม่ต้องสนใจ:\n  - เฟ
+ ดประกาศดอกเบี้ยแทบไม่ขยั
+ บ กลุ่มสาธารณูปโภค · กลุ่ม
+ สุขภาพ · บิตคอยน์ · อีเธอเร
+ ียม — จากสถิติ 46 ครั้งที่ผ่
+ านมา วันแบบนี้ ขยับพวกนี้
+ ต่ำสุดแค่ 0.96x ของวันปกติ คื
+ อไม่ต่างจากวันธรรมดา วัน
+ นี้ไม่ต้องเอาข่าวนี้ไปคิ
+ ดกับพวกนี้\n\nขยับมากสุด:\n  อ
+ ีเธอเรียม: +4.48% วันนี้\, -17.8% ใน
+ เดือน\n  กลุ่มเทคโนโลยี: -3.76% 
+ วันนี้\, -8.9% ในเดือน\n  บิตคอย
+ น์: +3.65% วันนี้\, -25.8% ในเดือน\n  ห
+ ุ้นเทค Nasdaq 100: -2.64% วันนี้\, -5.4% ใน
+ เดือน\n  ตลาดเกิดใหม่: -2.35% วั
+ นนี้\, -4.0% ในเดือน\n\nยืดตัวผิ
+ ดปกติ:\n  หุ้นจีน: -2.1 SD จากค่าเ
+ ฉลี่ย 60 วัน (-10.2% ในเดือน)\n  ยืด
+ ตัวคือข้อเท็จจริงเรื่องร
+ าคา ไม่ใช่สัญญาณ — งานวิจั
+ ยพบว่ากฎ mean-reversion แยกไม่ออกจ
+ ากการสุ่ม\n\nผลตอบแทน funding carry:\n
+   ตะกร้าให้ +4.0% ต่อปีสุทธิ = $3.
+ 34 ต่อเดือน บนทุน $1\,000.00 (จาก gate)\
+ n  ต่ำกว่าเกณฑ์ 15% จึงยังไม่
+ ทำอะไร\n\nดูฉบับเต็ม (แผนที่
+  + หลักฐาน): https://ayfew.github.io/Print-Money/\n\nส
+ ถิติความแม่นของบรีฟนี้:\n  
+ ที่ผ่านมาบรีฟนี้ทายถูก 62% 
+ จาก 435 ครั้ง (เหรียญได้ 50%) — ด
+ ูเองได้ด้วย `pm score`\n\nแหล่งข้อ
+ มูล:\n  [official] Federal Reserve — https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\n  [official] Federal Reserve Bank 
+ of New York — https://www.newyorkfed.org/markets/reference-rates/effr\
+ n  [official] US Treasury — https://home.treasury.gov/resource-center/
+ data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curv
+ e\n  [primary] Cboe Global Markets — https://www.cboe.com/tradable_pro
+ ducts/vix/\n  [derived] printmoney 2s10s spread — https://github.com/a
+ yfew/Print-Money#readme\n  [derived] printmoney event impact — https:/
+ /github.com/ayfew/Print-Money#readme\n  [derived] printmoney volatility 
+ percentile — https://github.com/ayfew/Print-Money#readme\n\nส่ว
+ นใหญ่มันจะบอกว่าไม่มีอะไ
+ ร และส่วนใหญ่นั่นคือคำตอ
+ บที่ถูก — รัน `pm study` เพื่อดูเ
+ ลขคณิต 10 ปีที่อยู่เบื้องห
+ ลัง
+URL:https://ayfew.github.io/Print-Money/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
