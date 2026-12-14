@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "risk": {
     "BTC-USD": "extreme",
     "DIA": "extreme",
     "EEM": "extreme",
     "EFA": "elevated",
-    "ETH-USD": "normal",
+    "ETH-USD": "elevated",
     "EWJ": "elevated",
     "FXI": "normal",
     "GLD": "elevated",
@@ -27,16 +27,16 @@
     "XLV": "elevated"
   },
   "event_days": [],
-  "carry_net": 0.07807,
+  "carry_net": 0.07966,
   "quiet": false,
   "previous": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "risk": {
       "BTC-USD": "extreme",
       "DIA": "extreme",
       "EEM": "extreme",
       "EFA": "elevated",
-      "ETH-USD": "elevated",
+      "ETH-USD": "normal",
       "EWJ": "elevated",
       "FXI": "normal",
       "GLD": "elevated",
@@ -58,7 +58,7 @@
       "XLV": "elevated"
     },
     "event_days": [],
-    "carry_net": 0.06351,
+    "carry_net": 0.07807,
     "quiet": false
   }
 }
