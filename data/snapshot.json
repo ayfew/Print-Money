@@ -1,5 +1,5 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "risk": {
     "BTC-USD": "extreme",
     "DIA": "extreme",
@@ -27,10 +27,10 @@
     "XLV": "elevated"
   },
   "event_days": [],
-  "carry_net": 0.04792,
+  "carry_net": 0.05044,
   "quiet": false,
   "previous": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "risk": {
       "BTC-USD": "extreme",
       "DIA": "extreme",
@@ -58,7 +58,7 @@
       "XLV": "elevated"
     },
     "event_days": [],
-    "carry_net": 0.03583,
+    "carry_net": 0.04792,
     "quiet": false
   }
 }
