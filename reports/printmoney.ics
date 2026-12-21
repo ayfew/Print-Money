@@ -11288,4 +11288,77 @@ DESCRIPTION:อ่านประมาณ 89 วินาที\n\nค
 URL:https://ayfew.github.io/Print-Money/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:77e5361ca411e381ca20@printmoney
+DTSTAMP:20261221T054250Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ช้างขาว: 8 ตลาดกำลังร้อน
+DESCRIPTION:อ่านประมาณ 78 วินาที\n\nค
+ วามเสี่ยงวันนี้กระจุกอยู
+ ่ที่ บิตคอยน์ · ตลาดเกิดให
+ ม่ · หุ้นเทค Nasdaq 100 — 8 ตลาดผัน
+ ผวนสูงสุด ของตัวเอง ตัวแร
+ งสุดอยู่ที่ 39% (100% ของประวัต
+ ิตัวเอง)\n\nบริบทมหภาค:\n  - ดอก
+ เบี้ยนโยบายสหรัฐ (EFFR): 4.14% (+0bp จ
+ ากเมื่อวาน\, สูงกว่า 100% ของ 2 
+ ปีที่ผ่านมา)\n  - พันธบัตร 2 ป
+ ี: 4.81% (+0bp จากเมื่อวาน\, สูงกว่
+ า 97% ของ 2 ปีที่ผ่านมา)\n  - พันธ
+ บัตร 10 ปี: 4.98% (-1bp จากเมื่อวาน\, 
+ สูงกว่า 92% ของ 2 ปีที่ผ่านมา)
+ \n  - ส่วนต่าง 2 ปี–10 ปี: 0.17% — ปกต
+ ิ (-1bp จากเมื่อวาน)\n  - ผลตอบแท
+ นแท้จริง 10 ปี (TIPS): 2.84% (-2bp จากเม
+ ื่อวาน\, สูงกว่า 95% ของ 2 ปีที
+ ่ผ่านมา)\n  - VIX (ดัชนีความกลัว
+ ): 17.39 (-2.99 จากเมื่อวาน\, สูงกว่
+ า 50% ของ 2 ปีที่ผ่านมา)\n\nระวั
+ ง:\n  - 16 จาก 24 ตลาดผันผวนเกินป
+ กติของตัวเอง เช่น บิตคอยน
+ ์ · ตลาดเกิดใหม่ · หุ้นเทค Nas
+ daq 100 · กลุ่มเทคโนโลยี · ดาวโจ
+ นส์ · หุ้นสหรัฐ S&P 500 — สุดโต่
+ งสุดคือ บิตคอยน์ ที่ผันผว
+ น 39% ต่อปี สูงกว่า 100% ของประว
+ ัติตัวเอง\n\nไม่มีอะไรเปลี
+ ่ยนจากเมื่อวาน\n\nขยับมากส
+ ุด:\n  อีเธอเรียม: -3.48% วันนี้\, -
+ 8.8% ในเดือน\n  บิตคอยน์: -3.07% วัน
+ นี้\, -23.9% ในเดือน\n  กลุ่มพลัง
+ งาน: +2.32% วันนี้\, -2.0% ในเดือน\n  
+ เงิน: -1.99% วันนี้\, -5.4% ในเดือน\n 
+  กลุ่มเทคโนโลยี: +1.69% วันนี้\,
+  +2.7% ในเดือน\n\nยืดตัวผิดปกติ:
+ \n  ดอลลาร์สหรัฐ: +2.1 SD จากค่าเ
+ ฉลี่ย 60 วัน (+2.9% ในเดือน)\n  ยืด
+ ตัวคือข้อเท็จจริงเรื่องร
+ าคา ไม่ใช่สัญญาณ — งานวิจั
+ ยพบว่ากฎ mean-reversion แยกไม่ออกจ
+ ากการสุ่ม\n\nผลตอบแทน funding carry:\n
+   ตะกร้าให้ +9.1% ต่อปีสุทธิ = $7.
+ 56 ต่อเดือน บนทุน $1\,000.00 (จาก gate)\
+ n  ต่ำกว่าเกณฑ์ 15% จึงยังไม่
+ ทำอะไร\n\nดูฉบับเต็ม (แผนที่
+  + หลักฐาน): https://ayfew.github.io/Print-Money/\n\nส
+ ถิติความแม่นของบรีฟนี้:\n  
+ ที่ผ่านมาบรีฟนี้ทายถูก 62% 
+ จาก 435 ครั้ง (เหรียญได้ 50%) — ด
+ ูเองได้ด้วย `pm score`\n\nแหล่งข้อ
+ มูล:\n  [official] Federal Reserve Bank of New York — https://ww
+ w.newyorkfed.org/markets/reference-rates/effr\n  [official] US Treasury 
+ — https://home.treasury.gov/resource-center/data-chart-center/interest
+ -rates/TextView?type=daily_treasury_yield_curve\n  [primary] Cboe Global
+  Markets — https://www.cboe.com/tradable_products/vix/\n  [derived] pr
+ intmoney 2s10s spread — https://github.com/ayfew/Print-Money#readme\n 
+  [derived] printmoney volatility percentile — https://github.com/ayfew
+ /Print-Money#readme\n\nส่วนใหญ่มันจะบอก
+ ว่าไม่มีอะไร และส่วนใหญ่
+ นั่นคือคำตอบที่ถูก — รัน `pm
+  study` เพื่อดูเลขคณิต 10 ปีที่อ
+ ยู่เบื้องหลัง
+URL:https://ayfew.github.io/Print-Money/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
