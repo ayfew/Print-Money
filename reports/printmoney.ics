@@ -11499,4 +11499,84 @@ DESCRIPTION:อ่านประมาณ 72 วินาที\n\nค
 URL:https://ayfew.github.io/Print-Money/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:00cab08cb288a0e03ce5@printmoney
+DTSTAMP:20261224T060637Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:ช้างขาว: 2 ตลาดกำลังร้อน
+DESCRIPTION:อ่านประมาณ 87 วินาที\n\nค
+ วามเสี่ยงวันนี้กระจุกอยู
+ ่ที่ บิตคอยน์ · ดอลลาร์สหร
+ ัฐ — 2 ตลาดผันผวนสูงสุด ของ
+ ตัวเอง ตัวแรงสุดอยู่ที่ 39% 
+ (100% ของประวัติตัวเอง)\n\nเปลี
+ ่ยนจากเมื่อวาน:\n  - 13 ตลาดคว
+ ามเสี่ยงลดลง (extreme → elevated): ดาว
+ โจนส์ · ตลาดเกิดใหม่ · หุ้น
+ ประเทศพัฒนาแล้ว (นอกสหรัฐ)
+  · หุ้นญี่ปุ่น\n\nทำไมถึงขยั
+ บ:\n  - เงิน +1.18% วันนี้ — VIX (ดัชน
+ ีความกลัว) ขยับ -1.67 ทั้งสองเ
+ คยสวนทางกันที่ r = -0.26 จาก 750 ว
+ ัน (ความสัมพันธ์ปานกลาง)\n  
+ นี่คือการอธิบายสิ่งที่เก
+ ิดไปแล้ว ไม่ใช่การทำนาย — 
+ ค่า r วัดจากวันเดียวกัน ไม
+ ่ได้วัดว่าพรุ่งนี้จะเป็น
+ ยังไง\n\nบริบทมหภาค:\n  - ดอกเบ
+ ี้ยนโยบายสหรัฐ (EFFR): 4.14% (+0bp จาก
+ เมื่อวาน\, สูงกว่า 100% ของ 2 ปี
+ ที่ผ่านมา)\n  - พันธบัตร 2 ปี: 4.8
+ 6% (+1bp จากเมื่อวาน\, สูงกว่า 99% 
+ ของ 2 ปีที่ผ่านมา)\n  - พันธบั
+ ตร 10 ปี: 5.03% (+1bp จากเมื่อวาน\, สู
+ งกว่า 94% ของ 2 ปีที่ผ่านมา)\n  - 
+ ส่วนต่าง 2 ปี–10 ปี: 0.17% — ปกติ (+
+ 0bp จากเมื่อวาน)\n  - ผลตอบแทนแ
+ ท้จริง 10 ปี (TIPS): 2.86% (+0bp จากเมื่
+ อวาน\, สูงกว่า 95% ของ 2 ปีที่ผ
+ ่านมา)\n  - VIX (ดัชนีความกลัว): 15.
+ 68 (-1.67 จากเมื่อวาน\, สูงกว่า 19% 
+ ของ 2 ปีที่ผ่านมา)\n\nระวัง:\n  - 
+ 8 จาก 24 ตลาดผันผวนเกินปกติข
+ องตัวเอง เช่น บิตคอยน์ · ดอ
+ ลลาร์สหรัฐ · อีเธอเรียม · ห
+ ุ้นเทค Nasdaq 100 · หุ้นสหรัฐ S&P 500 · 
+ กลุ่มพลังงาน — สุดโต่งสุด
+ คือ บิตคอยน์ ที่ผันผวน 39% ต
+ ่อปี สูงกว่า 100% ของประวัติ
+ ตัวเอง\n\nขยับมากสุด:\n  น้ำมั
+ น: -3.59% วันนี้\, +3.1% ในเดือน\n  กล
+ ุ่มเทคโนโลยี: +1.26% วันนี้\, +2.9% 
+ ในเดือน\n  หุ้นเทค Nasdaq 100: +1.21% วั
+ นนี้\, +4.2% ในเดือน\n  เงิน: +1.18% ว
+ ันนี้\, -2.7% ในเดือน\n  หุ้นจีน: 
+ +1.03% วันนี้\, +1.5% ในเดือน\n\nผลตอ
+ บแทน funding carry:\n  ตะกร้าให้ +4.2% ต่
+ อปีสุทธิ = $3.50 ต่อเดือน บนทุ
+ น $1\,000.00 (จาก gate)\n  ต่ำกว่าเกณฑ์ 
+ 15% จึงยังไม่ทำอะไร\n\nดูฉบับ
+ เต็ม (แผนที่ + หลักฐาน): https://ayfew
+ .github.io/Print-Money/\n\nสถิติความแม่นขอ
+ งบรีฟนี้:\n  ที่ผ่านมาบรีฟน
+ ี้ทายถูก 62% จาก 435 ครั้ง (เหรี
+ ยญได้ 50%) — ดูเองได้ด้วย `pm score`
+ \n\nแหล่งข้อมูล:\n  [official] Federal Reserve Ban
+ k of New York — https://www.newyorkfed.org/markets/reference-rates/eff
+ r\n  [official] US Treasury — https://home.treasury.gov/resource-cente
+ r/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_cu
+ rve\n  [primary] Cboe Global Markets — https://www.cboe.com/tradable_p
+ roducts/vix/\n  [derived] printmoney 2s10s spread — https://github.com
+ /ayfew/Print-Money#readme\n  [derived] printmoney macro links — https:
+ //github.com/ayfew/Print-Money#readme\n  [derived] printmoney volatility
+  percentile — https://github.com/ayfew/Print-Money#readme\n\nส่ว
+ นใหญ่มันจะบอกว่าไม่มีอะไ
+ ร และส่วนใหญ่นั่นคือคำตอ
+ บที่ถูก — รัน `pm study` เพื่อดูเ
+ ลขคณิต 10 ปีที่อยู่เบื้องห
+ ลัง
+URL:https://ayfew.github.io/Print-Money/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
