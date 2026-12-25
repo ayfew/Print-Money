@@ -1376,3 +1376,12 @@
 {"day": "2026-12-24", "symbol": "UUP", "call": "extreme", "called_percentile": 0.9583, "recorded_at": "2026-12-24T06:06:36.999025+00:00"}
 {"day": "2026-12-24", "symbol": "XLE", "call": "elevated", "called_percentile": 0.8646, "recorded_at": "2026-12-24T06:06:36.999028+00:00"}
 {"day": "2026-12-24", "symbol": "XLK", "call": "elevated", "called_percentile": 0.8542, "recorded_at": "2026-12-24T06:06:36.999030+00:00"}
+{"day": "2026-12-25", "symbol": "BTC-USD", "call": "extreme", "called_percentile": 1.0, "recorded_at": "2026-12-25T06:01:56.073457+00:00"}
+{"day": "2026-12-25", "symbol": "DIA", "call": "elevated", "called_percentile": 0.8438, "recorded_at": "2026-12-25T06:01:56.073469+00:00"}
+{"day": "2026-12-25", "symbol": "ETH-USD", "call": "elevated", "called_percentile": 0.8592, "recorded_at": "2026-12-25T06:01:56.073475+00:00"}
+{"day": "2026-12-25", "symbol": "FXI", "call": "calm", "called_percentile": 0.1042, "recorded_at": "2026-12-25T06:01:56.073478+00:00"}
+{"day": "2026-12-25", "symbol": "QQQ", "call": "elevated", "called_percentile": 0.8438, "recorded_at": "2026-12-25T06:01:56.073482+00:00"}
+{"day": "2026-12-25", "symbol": "SPY", "call": "elevated", "called_percentile": 0.8646, "recorded_at": "2026-12-25T06:01:56.073485+00:00"}
+{"day": "2026-12-25", "symbol": "UUP", "call": "extreme", "called_percentile": 0.9583, "recorded_at": "2026-12-25T06:01:56.073490+00:00"}
+{"day": "2026-12-25", "symbol": "XLE", "call": "elevated", "called_percentile": 0.8542, "recorded_at": "2026-12-25T06:01:56.073493+00:00"}
+{"day": "2026-12-25", "symbol": "XLK", "call": "elevated", "called_percentile": 0.8438, "recorded_at": "2026-12-25T06:01:56.073496+00:00"}
