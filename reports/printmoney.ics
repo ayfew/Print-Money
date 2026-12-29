@@ -11926,4 +11926,91 @@ DESCRIPTION:อ่านประมาณ 94 วินาที\n\nค
 URL:https://ayfew.github.io/Print-Money/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:328d57ac57d0465f5bbe@printmoney
+DTSTAMP:20261229T070926Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:ช้างขาว: 2 ตลาดกำลังร้อน
+DESCRIPTION:อ่านประมาณ 96 วินาที\n\nค
+ วามเสี่ยงวันนี้กระจุกอยู
+ ่ที่ ดอลลาร์สหรัฐ · บิตคอย
+ น์ — 2 ตลาดผันผวนสูงสุด ของ
+ ตัวเอง ตัวแรงสุดอยู่ที่ 6% (
+ 97% ของประวัติตัวเอง)\n\nเปลี่
+ ยนจากเมื่อวาน:\n  - 1 ตลาดความ
+ เสี่ยงลดลง (normal → calm): อสังหาฯ 
+ สหรัฐ\n\nบริบทมหภาค:\n  - ดอกเบ
+ ี้ยนโยบายสหรัฐ (EFFR): 4.14% (+0bp จาก
+ เมื่อวาน\, สูงกว่า 100% ของ 2 ปี
+ ที่ผ่านมา)\n  - พันธบัตร 2 ปี: 4.8
+ 5% (+0bp จากเมื่อวาน\, สูงกว่า 98% 
+ ของ 2 ปีที่ผ่านมา)\n  - พันธบั
+ ตร 10 ปี: 5.04% (+0bp จากเมื่อวาน\, สู
+ งกว่า 94% ของ 2 ปีที่ผ่านมา)\n  - 
+ ส่วนต่าง 2 ปี–10 ปี: 0.19% — ปกติ (+
+ 0bp จากเมื่อวาน)\n  - ผลตอบแทนแ
+ ท้จริง 10 ปี (TIPS): 2.87% (+0bp จากเมื่
+ อวาน\, สูงกว่า 96% ของ 2 ปีที่ผ
+ ่านมา)\n  - VIX (ดัชนีความกลัว): 15.
+ 43 (+0.61 จากเมื่อวาน\, สูงกว่า 16% 
+ ของ 2 ปีที่ผ่านมา)\n\nจับตา:\n  - 
+ ตัวเลขการจ้างงานสหรัฐ อี
+ ก 3 วัน (08:30 New York) — จากสถิติ 101 คร
+ ั้ง วันแบบนี้ขยับ 1.10x ของวั
+ นปกติ แรงสุดถึง 1.37x ที่ควรด
+ ูคือ พันธบัตรสหรัฐระยะยา
+ ว · หุ้นญี่ปุ่น · ตลาดเกิดใ
+ หม่ · หุ้นเล็กสหรัฐ · หุ้นเ
+ ทค Nasdaq 100\n\nระวัง:\n  - 7 จาก 24 ตลาด
+ ผันผวนเกินปกติของตัวเอง 
+ เช่น ดอลลาร์สหรัฐ · บิตคอย
+ น์ · ดาวโจนส์ · หุ้นสหรัฐ S&P 50
+ 0 · หุ้นเทค Nasdaq 100 · กลุ่มพลังง
+ าน — สุดโต่งสุดคือ ดอลลาร์
+ สหรัฐ ที่ผันผวน 6% ต่อปี สูง
+ กว่า 97% ของประวัติตัวเอง\n\nไ
+ ม่ต้องสนใจ:\n  - ตัวเลขการจ้
+ างงานสหรัฐแทบไม่ขยับ อีเ
+ ธอเรียม · บิตคอยน์ · กลุ่มส
+ ินค้าจำเป็น · อสังหาฯ สหรั
+ ฐ — จากสถิติ 101 ครั้งที่ผ่า
+ นมา วันแบบนี้ ขยับพวกนี้ต
+ ่ำสุดแค่ 0.90x ของวันปกติ คือ
+ ไม่ต่างจากวันธรรมดา วันน
+ ี้ไม่ต้องเอาข่าวนี้ไปคิด
+ กับพวกนี้\n\nขยับมากสุด:\n  เง
+ ิน: -1.51% วันนี้\, +1.7% ในเดือน\n  ห
+ ุ้นจีน: -1.10% วันนี้\, +2.3% ในเดือ
+ น\n  ทองคำ: -1.03% วันนี้\, +0.5% ในเด
+ ือน\n  บิตคอยน์: -0.67% วันนี้\, +3.2%
+  ในเดือน\n  ตลาดเกิดใหม่: -0.60% 
+ วันนี้\, +2.1% ในเดือน\n\nผลตอบแ
+ ทน funding carry:\n  ตะกร้าให้ +1.2% ต่อป
+ ีสุทธิ = $1.03 ต่อเดือน บนทุน $1\,
+ 000.00 (จาก gate)\n  ต่ำกว่าเกณฑ์ 15% จ
+ ึงยังไม่ทำอะไร\n\nดูฉบับเต
+ ็ม (แผนที่ + หลักฐาน): https://ayfew.githu
+ b.io/Print-Money/\n\nสถิติความแม่นของบ
+ รีฟนี้:\n  ที่ผ่านมาบรีฟนี้
+ ทายถูก 62% จาก 435 ครั้ง (เหรียญ
+ ได้ 50%) — ดูเองได้ด้วย `pm score`\n\n
+ แหล่งข้อมูล:\n  [official] Federal Reserve Bank of
+  New York — https://www.newyorkfed.org/markets/reference-rates/effr\n 
+  [official] US Bureau of Labor Statistics — https://www.bls.gov/schedu
+ le/news_release/empsit.htm\n  [official] US Treasury — https://home.tr
+ easury.gov/resource-center/data-chart-center/interest-rates/TextView?typ
+ e=daily_treasury_yield_curve\n  [primary] Cboe Global Markets — https:
+ //www.cboe.com/tradable_products/vix/\n  [derived] printmoney 2s10s spre
+ ad — https://github.com/ayfew/Print-Money#readme\n  [derived] printmon
+ ey event impact — https://github.com/ayfew/Print-Money#readme\n  [deri
+ ved] printmoney volatility percentile — https://github.com/ayfew/Print
+ -Money#readme\n\nส่วนใหญ่มันจะบอกว่
+ าไม่มีอะไร และส่วนใหญ่นั
+ ่นคือคำตอบที่ถูก — รัน `pm study
+ ` เพื่อดูเลขคณิต 10 ปีที่อยู
+ ่เบื้องหลัง
+URL:https://ayfew.github.io/Print-Money/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
