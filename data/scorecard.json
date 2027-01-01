@@ -1,70 +1,70 @@
 {
-  "measured_at": "2026-12-01T17:39:42.563343+00:00",
+  "measured_at": "2027-01-01T08:40:07.386329+00:00",
   "span": "10y over 24 markets",
   "backtest": {
     "label": "backtest",
-    "n": 5296,
-    "hits": 4279,
-    "rate": 0.808,
+    "n": 5267,
+    "hits": 4276,
+    "rate": 0.8118,
     "stderr": 0.0054,
-    "lower_bound": 0.7969,
+    "lower_bound": 0.8008,
     "beats_coin": true,
     "call_date_range": {
-      "start": "2017-04-01",
-      "end": "2026-11-03"
+      "start": "2017-05-02",
+      "end": "2026-12-06"
     },
     "by_call": {
       "calm": {
-        "n": 1437,
-        "rate": 0.6889
+        "n": 1423,
+        "rate": 0.6957
       },
       "elevated": {
-        "n": 2163,
-        "rate": 0.8031
+        "n": 2131,
+        "rate": 0.809
       },
       "extreme": {
-        "n": 1696,
-        "rate": 0.9151
+        "n": 1713,
+        "rate": 0.9119
       }
     }
   },
   "live": {
     "label": "live",
-    "n": 435,
-    "hits": 270,
-    "rate": 0.6207,
-    "stderr": 0.0233,
-    "lower_bound": 0.5733,
+    "n": 780,
+    "hits": 540,
+    "rate": 0.6923,
+    "stderr": 0.0165,
+    "lower_bound": 0.6583,
     "beats_coin": true,
     "call_date_range": {
       "start": "2026-08-26",
-      "end": "2026-11-05"
+      "end": "2026-12-12"
     },
     "by_call": {
       "calm": {
-        "n": 340,
-        "rate": 0.6588
+        "n": 359,
+        "rate": 0.6351
       },
       "elevated": {
-        "n": 89,
-        "rate": 0.4494
+        "n": 212,
+        "rate": 0.6085
       },
       "extreme": {
-        "n": 6,
-        "rate": 1.0
+        "n": 209,
+        "rate": 0.8756
       }
     }
   },
   "worst_markets": [
     {
       "symbol": "XLF",
-      "n": 225,
-      "rate": 0.6933
+      "n": 218,
+      "rate": 0.7248
     },
     {
-      "symbol": "USO",
-      "n": 244,
-      "rate": 0.7295
+      "symbol": "UUP",
+      "n": 259,
+      "rate": 0.7259
     },
     {
       "symbol": "ETH-USD",
@@ -72,14 +72,14 @@
       "rate": 0.7305
     },
     {
-      "symbol": "UUP",
-      "n": 258,
-      "rate": 0.7364
+      "symbol": "USO",
+      "n": 234,
+      "rate": 0.7308
     },
     {
       "symbol": "BTC-USD",
-      "n": 301,
-      "rate": 0.7641
+      "n": 316,
+      "rate": 0.7785
     }
   ]
 }
